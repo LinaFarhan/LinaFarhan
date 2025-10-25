@@ -1,156 +1,83 @@
-👩‍💻 Lina Farhan Dabwan Saif Al-Sharabi
-Information Technology Engineer | Full-Stack Developer | Educator
+ ر<h1 align="center">👩🏼‍💻 Hi, I'm Lina Farhan Dabwan Saif Al-Sharabi</h1>
 
-🌟 Professional Profile
-IT Engineer with a Bachelor's degree in Information Technology Engineering from Taiz University, graduating with Very Good honors and ranking 5th in class. Experienced in full-stack web development using Laravel and Vue.js, project management, and ICDL instruction. Passionate about creating technology solutions that drive innovation and community development.
+<p align="center">
+  🎓 <b>Information Technology Engineer</b> from Yemen<br>
+  💼 Passionate about <b>Project Management, Web Development (Laravel & Vue.js), and Teaching ICDL</b><br>
+  🌿 Inspired by innovation, education, and community development.
+</p>
 
-🛠 Technical Expertise
-Frontend Development
-HTML5, CSS3, JavaScript (ES6+)
+---
 
-Vue.js, Vuex, Vue Router
+### 🌸 About Me
 
-Tailwind CSS, Bootstrap
+I’m an **IT Engineer** with a Bachelor's degree in Information Technology Engineering from **Taiz University (2019)**, graduating with a **Very Good GPA** and ranked **5th in class**.  
+I have strong experience in **teaching, software development, and managing digital systems** — especially with Laravel, Vue.js, and MySQL.  
+I’m passionate about creating technology-driven solutions that empower communities and enhance user experience.
 
-Responsive Web Design
+---
 
-Backend Development
-PHP, Laravel Framework
+### 💡 Technical Skills
 
-Node.js, Express.js
+| Category | Tools & Technologies |
+|-----------|----------------------|
+| **Frontend** | HTML, CSS, JavaScript, Vue.js, Tailwind CSS |
+| **Backend** | PHP, Laravel, Node.js, RESTful APIs |
+| **Database** | MySQL, MongoDB |
+| **Version Control** | Git & GitHub |
+| **Design / UI-UX** | Figma, Adobe Photoshop, Canva |
+| **Other Skills** | ICDL Instructor, Project Planning, Problem Solving, Team Collaboration |
 
-RESTful API Development
+---
 
-Authentication & Authorization
+### 💼 Experience
 
-Database Management
-MySQL, Database Design
+- **Software Developer – Saba Foundation for Development (2025)**  
+  Worked on improving digital systems, enhancing user interfaces, and managing code via Git and GitHub.
 
-MongoDB
+- **Computer Teacher – Al-Nibras Private Schools (2020)**  
+  Taught ICDL and basic computer skills, prepared digital exams, and supervised lab activities.
 
-Eloquent ORM
+- **IT Intern – Sabafon (2019)**  
+  Assisted in network management, Help Desk operations, and system maintenance.
 
-Tools & Technologies
-Git & GitHub (Version Control)
+- **Trainee – Yemeni Bank for Reconstruction and Development (2024)**  
+  Gained experience in customer service, remittances, credits, and core banking operations.
 
-Figma (UI/UX Design)
+---
 
-Adobe Photoshop, Canva
+### 🎓 Education & Certifications
 
-Postman, Docker
+- 🎓 **B.Sc. in Information Technology Engineering** – Taiz University, 2019  
+- 🧾 **ICDL Certification**, 2021  
+- 🗣️ **Diploma in English**, Leadership Institute, 2021  
+- 🎨 **Graphics Design Diploma**, Youth Leadership Institute, 2020  
+- 💡 **Courses in:** Project Management, Accounting, Marketing, and First Aid.
 
-Professional Skills
-Project Management & Planning
+---
 
-Team Leadership & Collaboration
+### 🚀 Projects & Interests
 
-Problem-Solving & Analytical Thinking
+- 🌐 **Web Development:** Building Laravel + Vue.js systems.  
+- 🧩 **Design & UI:** Crafting user-friendly interfaces and improving UX.  
+- 📊 **Project Management:** Planning and organizing team-based digital projects.  
+- 🤝 **Community Development:** Using tech to support sustainable and social growth.
 
-ICDL Instruction & Curriculum Development
+---
 
-💼 Professional Experience
-Software Developer | Saba Foundation for Development
-*2025*
+### 📫 Contact Me
 
-Enhanced digital systems and improved user interface experiences
+- 📧 Email: [linasaif333@gmail.com](mailto:linasaif333@gmail.com)  
+- 📱 Phone: +967 774503532  
+- 💼 LinkedIn: [linkedin.com/in/lina-s-541746177](https://www.linkedin.com/in/lina-s-541746177)  
+- 💻 GitHub: [github.com/LinaSaif](https://github.com/LinaSaif)
 
-Managed codebase using Git and GitHub version control
+---
 
-Collaborated with cross-functional teams to deliver scalable solutions
+### 🌷 Quote I Live By
+> *"Technology becomes meaningful when it empowers people and drives positive change."*
 
-Computer Teacher | Al-Nibras Private Schools
-*2020*
+---
 
-Developed and delivered ICDL curriculum to students
-
-Created and administered digital examinations
-
-Managed computer laboratory operations and technical support
-
-IT Intern | Sabafon
-*2019*
-
-Assisted in network administration and maintenance
-
-Provided Help Desk support and troubleshooting
-
-Participated in system maintenance procedures
-
-Banking Trainee | Yemeni Bank for Reconstruction and Development
-*2024*
-
-Gained comprehensive exposure to banking operations
-
-Handled customer service, remittances, and credit processes
-
-Learned core banking system operations
-
-🎓 Education & Certifications
-Formal Education
-B.Sc. in Information Technology Engineering
-Taiz University | 2019 | Very Good GPA | Ranked 5th in Class
-
-Professional Certifications
-International Computer Driving License (ICDL) | 2021
-
-Diploma in English | Leadership Institute | 2021
-
-Graphics Design Diploma | Youth Leadership Institute | 2020
-
-Additional Training
-Project Management Fundamentals
-
-Accounting Principles
-
-Digital Marketing Strategies
-
-First Aid Certification
-
-🚀 Projects & Portfolio
-Web Development
-Full-stack applications using Laravel and Vue.js
-
-RESTful API development and integration
-
-Database design and optimization
-
-UI/UX Design
-User-centered interface design
-
-Wireframing and prototyping
-
-User experience optimization
-
-Educational Technology
-Digital learning materials development
-
-Educational platform design
-
-Technical training programs
-
-📈 GitHub Statistics
-<div align="center">
-https://github-readme-stats.vercel.app/api?username=LinaSaif&show_icons=true&theme=vue-dark&hide_border=true
-
-https://github-readme-stats.vercel.app/api/top-langs/?username=LinaSaif&layout=compact&theme=vue-dark&hide_border=true
-
-</div>
-📞 Contact Information
-Email: linasaif333@gmail.com
-
-Phone: +967 774 503 532
-
-LinkedIn: linkedin.com/in/lina-s-541746177
-
-GitHub: github.com/LinaSaif
-
-💡 Professional Philosophy
-"Technology reaches its true potential when it serves humanity, empowers communities, and creates opportunities for growth and innovation."
-
-<div align="center">
-🌸 Let's Connect and Create Impact Together
-https://img.shields.io/badge/Email-linasaif333@gmail.com-blue?style=flat-square&logo=gmail
-https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin
-https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github
-
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=LinaSaif&show_icons=true&theme=vue" alt="Lina's GitHub stats"/>
+</p>
