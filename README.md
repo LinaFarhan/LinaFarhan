@@ -66,8 +66,7 @@ I’m passionate about creating technology-driven solutions that empower communi
 
 ### 📫 Contact Me
 
-- 📧 Email: [linasaif333@gmail.com](mailto:linasaif333@gmail.com)  
-- 📱 Phone: +967 774503532  
+- 📧 Email: [linasaif333@gmail.com](mailto:linasaif333@gmail.com)   
 - 💼 LinkedIn: [linkedin.com/in/lina-s-541746177](https://www.linkedin.com/in/lina-s-541746177)  
 - 💻 GitHub: [github.com/LinaSaif](https://github.com/LinaSaif)
 
